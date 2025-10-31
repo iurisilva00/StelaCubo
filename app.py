@@ -217,13 +217,13 @@ if st.session_state.selected_product_id:
 else:
     # --- DRAWER (Sidebar) ---
     with st.sidebar:
-        st.image("assets\Gemini_Generated_Image_bkrw54bkrw54bkrw.png", width=150)
+        st.image("assets/Gemini_Generated_Image_bkrw54bkrw54bkrw.png", width=150)
         st.title("Menu")
         if st.button("Meu Carrinho 🛒"):
             st.toast("Funcionalidade em desenvolvimento")
 
     # --- Corpo da Página ---
-    st.image("assets\Gemini_Generated_Image_bkrw54bkrw54bkrw.png", width=200)
+    st.image("assets/Gemini_Generated_Image_bkrw54bkrw54bkrw.png", width=200)
     st.title("Peças Recondicionadas Certificadas")
     
     # Abrimos um container para a nossa grade de CSS
